@@ -1,0 +1,59 @@
+# أشياء لا تعرفها عن مكة
+
+> دليل مستقل عن مكة المكرمة في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-29
+- بيانات الأماكن بصيغة JSON: https://makkah.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [مكة في يوم واحد](https://makkah.naifalduraywish.com/one-day.html): لمن عنده عمرة ويوم زيادة، ومرتبة على أوقات الفتح والزحام.
+- [متاحف مكة](https://makkah.naifalduraywish.com/museums-tickets.html): جدول واحد تفتحه قبل ما تطلع من الفندق.
+- [فطور في مكة](https://makkah.naifalduraywish.com/breakfast.html): الفطور في مكة أكل حارة: جرة فول وتميس حار ومعصوب.
+- [مطاعم شعبية في مكة](https://makkah.naifalduraywish.com/makki-restaurants.html): سفرة مكة حجازية وبخارية وجاوية، لأن الحجاج جابوا طبخهم وبقوا.
+- [مطاعم وكافيهات تطل على الحرم في مكة](https://makkah.naifalduraywish.com/haram-view-restaurants.html): طاولة عند الزجاج، ووقت تتجنب فيه الزحمة.
+- [كافيهات مكة](https://makkah.naifalduraywish.com/cafes.html): محمصات ومقاهٍ يقصدها أهل مكة، وأغلبها في العوالي.
+- [أماكن للأطفال في مكة](https://makkah.naifalduraywish.com/kids.html): يوم خفيف على الصغار، وأشياء تريحك أنت في الحرم.
+- [أفضل وقت لزيارة مكة ومواعيد رمضان والحج 2027](https://makkah.naifalduraywish.com/best-time.html): الجو، ثم الزحام، ثم المواعيد اللي تغيّر الخطة.
+- [كيف توصل مكة وتتنقل](https://makkah.naifalduraywish.com/getting-around.html): من المحطة إلى باب الحرم، وكم يبعد كل مكان.
+- [هدايا مكة](https://makkah.naifalduraywish.com/gifts.html): عند الحرم كل شيء يشبه بعضه. وهذي أشياء من صنع مكة أو أهلها.
+- [من يحمل مفتاح الكعبة؟](https://makkah.naifalduraywish.com/kaaba-facts.html): ومعه أسئلة عن الباب والحجر والبناء والسيول.
+- [وين تروح في مكة بالليل؟](https://makkah.naifalduraywish.com/night.html): يبرد الجو، وتولع أنوار الحرم، وتبدأ المدينة.
+
+## معالم
+- [جبل النور وغار حراء](https://makkah.naifalduraywish.com/jabal-alnour-hira.html): غار ما يتسع إلا لأربعة أو خمسة، وفيه نزل أول الوحي على النبي ﷺ.
+- [حي حراء الثقافي بمكة](https://makkah.naifalduraywish.com/hira-cultural-district.html): معرض وحي ومتحف قرآن ومتحف قهوة، وكلها قبل أول درجة في الجبل.
+- [جبل ثور وغار ثور](https://makkah.naifalduraywish.com/jabal-thawr.html): ثلاث ليالٍ في غار، ومنها بدأت الهجرة إلى المدينة.
+- [المسجد الحرام](https://makkah.naifalduraywish.com/masjid-alharam.html): متى تجي، ووش تحتاج قبل ما تدخل، ووش تحت رجلك وأنت تطوف.
+- [بئر زمزم](https://makkah.naifalduraywish.com/zamzam-well.html): تمشي فوقها وأنت تطوف وما تدري.
+- [عرفات وجبل الرحمة ومسجد نمرة](https://makkah.naifalduraywish.com/arafat.html): المشعر الوحيد خارج حدود الحرم، وبقية السنة تلقاه هاديًا.
+- [منى ومزدلفة ومسجد البيعة](https://makkah.naifalduraywish.com/mina-muzdalifah.html): مدينة خيام كاملة تشتغل أيامًا معدودة في السنة.
+- [مسجد الجن ومقبرة المعلاة](https://makkah.naifalduraywish.com/jinn-mosque-almualla.html): محراب لقوه مدفونًا، ومقبرة أهل مكة من قبل الإسلام.
+- [مسجد التنعيم والجعرانة والحديبية](https://makkah.naifalduraywish.com/taneem-jiranah-hudaybiyah.html): ثلاثة أماكن على الطرق، وعندها يمر خط ما تشوفه.
+- [متحف برج الساعة بمكة](https://makkah.naifalduraywish.com/clock-tower-museum.html): تبدأ من المجرات وتنتهي بشرفة على الكعبة.
+- [مجمع كسوة الكعبة ومعرض عمارة الحرمين](https://makkah.naifalduraywish.com/kiswa-factory.html): ثوب يُصنع من جديد كل سنة، وباب الكعبة القديم في نفس الحي.
+- [عين زبيدة في مكة](https://makkah.naifalduraywish.com/ain-zubaida.html): ملكة شافت عطش الحجاج، فسقت مكة أكثر من ألف سنة.
+
+## فصول الدليل
+- [الرئيسية](https://makkah.naifalduraywish.com/): واجهة الدليل وفهرس الفصول
+- [أسئلة عن مكة](https://makkah.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم مكة](https://makkah.naifalduraywish.com/landmarks.html): 22 معلمًا بمواقعها
+- [أرض مكة مجسّمة](https://makkah.naifalduraywish.com/tour.html): 18 محطة على أربعة دروب
+- [أشياء لا تعرفها](https://makkah.naifalduraywish.com/secrets.html): 25 معلومة قصيرة
+- [الجديد والفعاليات](https://makkah.naifalduraywish.com/new.html): وش شغّال الآن ووش جاي
+- [الحكاية والتاريخ](https://makkah.naifalduraywish.com/story.html): 25 محطة وصور قديمة
+- [الأرض والتاريخ](https://makkah.naifalduraywish.com/history.html): الوادي والسيول وقريش
+- [السفرة المكية](https://makkah.naifalduraywish.com/food.html): 26 صنفًا ومكوناتها
+- [الحارة وأهلها](https://makkah.naifalduraywish.com/people.html): صنعة وعادة وكلمة
+- [المجتمع](https://makkah.naifalduraywish.com/society.html): النادي والمدارس والحارات
+- [الجبال والأودية](https://makkah.naifalduraywish.com/nature.html): 14 جبلًا وواديًا ونباتًا وطيرًا
+- [وين تاكل وتتقهوى](https://makkah.naifalduraywish.com/eat.html): 51 مكانًا للأكل والقهوة
+- [من صنع مكة](https://makkah.naifalduraywish.com/products.html): 12 منتجًا ووين تلقاها
+- [المسارات](https://makkah.naifalduraywish.com/routes.html): خمس جولات جاهزة
+- [رتّب رحلتك](https://makkah.naifalduraywish.com/trip.html): خطة على مقاسك
+- [قبل ما تجي](https://makkah.naifalduraywish.com/before.html): التصريح والزحام والنقل
+- [مكة بالأرقام](https://makkah.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
+- [عن الدليل](https://makkah.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور

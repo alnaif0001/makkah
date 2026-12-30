@@ -1,0 +1,42 @@
+/* مكة: granite, teak lattice, white marble, the green-blue of the Haram pigeons */
+@font-face{font-family:Kufam;src:url(../fonts/kufam-arabic-900-normal.woff2) format('woff2');font-weight:900;font-display:swap}
+@font-face{font-family:Kufam;src:url(../fonts/kufam-latin-900-normal.woff2) format('woff2');font-weight:900;unicode-range:U+0000-00FF;font-display:swap}
+@font-face{font-family:Kufam;src:url(../fonts/kufam-arabic-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Kufam;src:url(../fonts/kufam-latin-600-normal.woff2) format('woff2');font-weight:600;unicode-range:U+0000-00FF;font-display:swap}
+:root{--disp:Kufam,Plex,system-ui,sans-serif;--dw:600;
+--bg:#f3f4f2;--bg2:#e3e7e6;--card:#fff;--ink:#161c22;--line:#c9d0d0;
+--deep:#1b242d;--deep2:#2f3c48;--on:#f3f4f2;--soft:#f0a271;--softbg:#f8e3d6;
+--hot:#c2592b;--hotd:#9c4119;--acc:#2a9095;--wood:#7a3b1d;--wood2:#a3572f;
+--sh1:rgba(15,20,26,.6);--sh2:rgba(15,20,26,.88);
+--rb:3px;--rc:4px;--rs:0px;--dot:0;
+--pat-soft:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Cg fill='none' stroke='rgba(255,255,255,.055)' stroke-width='1.6'%3E%3Cpath d='M0 0L26 26M26 0L0 26M13 0V26M0 13H26'/%3E%3C/g%3E%3Cg fill='rgba(255,255,255,.055)'%3E%3Ccircle cx='13' cy='13' r='4.6'/%3E%3Ccircle r='4.6'/%3E%3Ccircle cx='26' r='4.6'/%3E%3Ccircle cy='26' r='4.6'/%3E%3Ccircle cx='26' cy='26' r='4.6'/%3E%3C/g%3E%3C/svg%3E");--lat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Cg fill='none' stroke='%237a3b1d' stroke-width='3'%3E%3Cpath d='M0 0L26 26M26 0L0 26M13 0V26M0 13H26'/%3E%3C/g%3E%3Cg fill='%237a3b1d'%3E%3Ccircle cx='13' cy='13' r='4.6'/%3E%3Ccircle r='4.6'/%3E%3Ccircle cx='26' r='4.6'/%3E%3Ccircle cy='26' r='4.6'/%3E%3Ccircle cx='26' cy='26' r='4.6'/%3E%3C/g%3E%3C/svg%3E");--lat2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Cg fill='none' stroke='%23b9693d' stroke-width='2'%3E%3Cpath d='M0 0L26 26M26 0L0 26M13 0V26M0 13H26'/%3E%3C/g%3E%3Cg fill='%23b9693d'%3E%3Ccircle cx='13' cy='13' r='4.6'/%3E%3Ccircle r='4.6'/%3E%3Ccircle cx='26' r='4.6'/%3E%3Ccircle cy='26' r='4.6'/%3E%3Ccircle cx='26' cy='26' r='4.6'/%3E%3C/g%3E%3C/svg%3E");--crown:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='18'%3E%3Cpath d='M0 18V9L6 9L10 2L14 9H26L30 2L34 9H40V18Z'/%3E%3C/svg%3E");--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60L0 55L6 54L11 53L17 55L22 55L28 53L33 53L39 55L44 58L50 57L56 56L61 56L67 54L72 52L78 49L83 46L89 42L94 41L100 41L106 39L111 40L117 35L122 31L128 31L133 28L139 26L144 25L150 20L156 18L161 18L167 19L172 19L178 17L183 16L189 17L194 14L200 12L206 9L211 8L217 6L222 7L228 6L233 8L239 7L244 9L250 10L256 8L261 5L267 4L272 8L278 10L283 13L289 13L294 17L300 20L306 21L311 21L317 24L322 24L328 25L333 25L339 21L344 19L350 20L356 21L361 19L367 19L372 19L378 18L383 18L389 21L394 23L400 22L406 21L411 22L417 24L422 27L428 30L433 30L439 29L444 32L450 34L456 35L461 33L467 35L472 33L478 34L483 29L489 27L494 23L500 21L506 16L511 11L517 10L522 8L528 6L533 2L539 6L544 12L550 17L556 19L561 20L567 19L572 20L578 25L583 27L589 31L594 32L600 34L606 35L611 38L617 38L622 38L628 40L633 44L639 48L644 51L650 49L656 49L661 52L667 52L672 52L678 50L683 48L689 45L694 43L700 43L706 44L711 45L717 45L722 47L728 46L733 48L739 47L744 45L750 44L756 42L761 41L767 37L772 33L778 33L783 29L789 25L794 25L800 24L806 24L811 24L817 28L822 28L828 28L833 25L839 25L844 22L850 25L856 26L861 29L867 34L872 38L878 41L883 45L889 46L894 44L900 45L906 44L911 43L917 43L922 41L928 42L933 44L939 43L944 42L950 41L956 41L961 38L967 38L972 38L978 38L983 37L989 34L994 29L1000 27L1006 22L1011 18L1017 15L1022 14L1028 15L1033 14L1039 15L1044 15L1050 15L1056 17L1061 16L1067 15L1072 15L1078 15L1083 18L1089 21L1094 21L1100 23L1106 24L1111 25L1117 26L1122 26L1128 25L1133 26L1139 29L1144 30L1150 31L1156 31L1161 32L1167 34L1172 34L1178 32L1183 29L1189 29L1194 27L1200 23L1206 20L1211 21L1217 21L1222 22L1228 24L1233 23L1239 22L1244 20L1250 20L1256 20L1261 19L1267 18L1272 15L1278 13L1283 11L1289 8L1294 6L1300 7L1306 8L1311 7L1317 8L1322 12L1328 15L1333 15L1339 14L1344 13L1350 15L1356 14L1361 18L1367 21L1372 22L1378 24L1383 27L1389 32L1394 36L1400 39L1406 40L1411 41L1417 42L1422 43L1428 45L1433 48L1439 48L1444 48L1450 48L1456 47L1461 44L1467 43L1472 41L1478 39L1483 36L1489 31L1494 27L1500 26L1506 23L1511 24L1517 24L1522 24L1528 24L1533 20L1539 20L1544 18L1550 17L1556 19L1561 22L1567 24L1572 25L1578 25L1583 22L1589 21L1594 21L1600 19L1600 60Z'/%3E%3C/svg%3E")}
+.edge::before{content:"";position:absolute;inset:auto 0 100%;margin-bottom:-1px;height:clamp(26px,4vw,58px);background:var(--bg);-webkit-mask:var(--edge) center/100% 100% no-repeat;mask:var(--edge) center/100% 100% no-repeat;z-index:1}
+.h2,.ph h1,.tq h1,.nx b,.nm b{font-weight:900}
+/* the word stands in the valley, its feet behind the front ridge */
+.hero{display:flex;flex-direction:column;justify-content:flex-end}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,20,26,.55),rgba(15,20,26,.12) 45%)}
+.hero .rg{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:max(100%,1050px);max-width:none;height:54%;z-index:1}
+.hero .hin{position:static;width:100%}
+.hero h1{position:absolute;inset:auto 0 clamp(236px,33%,360px);text-align:center;font-weight:900;font-size:min(38vw,44svh);line-height:1.25;z-index:0;color:#fff}
+.hero .hs{position:relative;z-index:2;padding-bottom:36px;display:grid;gap:4px 40px;justify-items:start}
+@media(min-width:860px){.hero .hs{grid-template-columns:minmax(0,1fr) auto;align-items:end}.hero .say{margin:0}.hero .dots{grid-column:2;justify-self:end}}
+.first{padding-bottom:20px}.mapsec{padding-top:60px}
+.pt[data-k=haram]::before{width:24px;height:24px;border-radius:0;background:#fff;box-shadow:0 0 0 3px var(--hot);transform:rotate(12deg)}
+/* landmarks: the facade of a Makkan house, every place behind a rawshan */
+.lm .win{border:solid var(--wood);border-width:0 9px 12px;margin-top:18px;overflow:visible;box-shadow:inset 0 0 0 3px var(--wood2)}
+.lm .win img,.lm .win .ty{clip-path:inset(0)}
+.lm .win::before{content:"";position:absolute;inset:-17px -16px auto;height:18px;background:var(--wood);-webkit-mask:var(--crown) center bottom/40px 18px repeat-x;mask:var(--crown) center bottom/40px 18px repeat-x;z-index:2}
+.lm .win::after{content:"";position:absolute;inset:auto 0 0;height:27%;background:var(--lat) center/26px 26px;border-top:7px solid var(--wood);transition:height .55s var(--ease);z-index:1}
+.lm:hover .win::after,.lm:focus-visible .win::after{height:0}
+.lm .pl{display:block;padding:0 4px}
+/* secrets: two wooden shutters */
+.sc{box-shadow:inset 0 0 0 9px var(--wood);perspective:1100px;overflow:visible}
+.sc::before,.sc::after{content:"";position:absolute;inset-block:9px;width:calc(50% - 9px);z-index:1;background:var(--lat2) center/26px 26px var(--wood);border:7px solid var(--wood2);transition:transform .8s var(--ease),visibility 0s}
+.sc::before{right:9px;transform-origin:100% 50%}.sc::after{left:9px;transform-origin:0 50%}
+.sc[aria-expanded=true]::before{transform:rotateY(100deg);visibility:hidden;transition:transform .8s var(--ease),visibility 0s .6s}.sc[aria-expanded=true]::after{transform:rotateY(-100deg);visibility:hidden;transition:transform .8s var(--ease),visibility 0s .6s}
+.sc .fr b{background:var(--wood);padding:6px 16px;border:3px solid var(--soft)}.sc:hover .fr b{background:var(--hotd)}
+.sc .bk{padding:clamp(20px,2.2vw,30px)}
+.fc,.eat{border-top:7px solid var(--wood)}
+.eat .im.ty,.fc .im.ty{background:var(--lat2) center/26px 26px var(--wood);text-shadow:0 0 10px var(--wood),0 0 10px var(--wood),0 0 4px var(--wood)}
+@media(prefers-reduced-motion:reduce){.sc[aria-expanded=true]::before,.sc[aria-expanded=true]::after{transition:none}}
+@media(max-width:859px){.hero h1{font-size:min(47vw,34svh);inset:auto 0 max(400px,50svh)}.hero .rg{height:58%}.hero .hs{padding-bottom:86px;align-content:end}.hero .say{margin-bottom:10px}}

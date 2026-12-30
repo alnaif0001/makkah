@@ -1,0 +1,607 @@
+{
+ "city": "مكة",
+ "updated": "2026-12-29",
+ "source": "https://makkah.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "haram",
+   "name": "المسجد الحرام",
+   "area": "قلب مكة، وادي إبراهيم",
+   "about": "كل حجر فيه وراه قصة، وأغلبها تمر من قدامك وما تنتبه لها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/masjid-alharam.html"
+  },
+  {
+   "id": "zamzam",
+   "name": "بئر زمزم",
+   "area": "شرق الكعبة، تحت صحن المطاف",
+   "about": "تمشي فوقها وأنت تطوف وما تدري",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%A6%D8%B1%20%D8%B2%D9%85%D8%B2%D9%85%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/zamzam-well.html"
+  },
+  {
+   "id": "masaa",
+   "name": "الصفا والمروة والمسعى",
+   "area": "شرق المسجد الحرام",
+   "about": "كان سوقا فيه حبوب ولحم وسمن قبل ما يصير جزءا من المسجد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B5%D9%81%D8%A7%20%D9%88%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%B9%D9%89%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/masjid-alharam.html"
+  },
+  {
+   "id": "hira",
+   "name": "جبل النور وغار حراء",
+   "area": "شمال شرق المسجد الحرام بنحو 4 كم",
+   "about": "غار ما يتسع إلا لأربعة أو خمسة، بدأ منه نزول الوحي",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20%D9%88%D8%BA%D8%A7%D8%B1%20%D8%AD%D8%B1%D8%A7%D8%A1%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/jabal-alnour-hira.html",
+   "note": "المسار مفتوح 24 ساعة، وفي صيف 2025 كان يُغلق من 11 ص إلى 4 م بسبب الحر"
+  },
+  {
+   "id": "hira-district",
+   "name": "حي حراء الثقافي",
+   "area": "سفح جبل النور",
+   "about": "متحف قرآن ومعرض وحي ومتحف قهوة في مكان واحد، وما يحتاج تطلع الجبل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%AD%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/hira-cultural-district.html",
+   "note": "السبت إلى الأربعاء 7:30 ص إلى 11:30 م، الخميس 7:30 ص إلى 1 ص، الجمعة 3:30 م إلى 1 ص (موقع اكتشف مكة، وأكدها تقرير ديسمبر 2026)"
+  },
+  {
+   "id": "thawr",
+   "name": "جبل ثور وحيه الثقافي",
+   "area": "جنوب مكة",
+   "about": "ثلاث ليالٍ في غار، ومنها بدأت الهجرة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%AB%D9%88%D8%B1%20%D9%88%D8%AD%D9%8A%D9%87%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/jabal-thawr.html"
+  },
+  {
+   "id": "mina",
+   "name": "مشعر منى",
+   "area": "بين مكة ومزدلفة",
+   "about": "مدينة خيام كاملة تشتغل أياما معدودة في السنة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B4%D8%B9%D8%B1%20%D9%85%D9%86%D9%89%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/mina-muzdalifah.html"
+  },
+  {
+   "id": "muzdalifah",
+   "name": "مشعر مزدلفة",
+   "area": "بين عرفات ومنى",
+   "about": "ليلة واحدة في السنة تبيت فيها أمة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B4%D8%B9%D8%B1%20%D9%85%D8%B2%D8%AF%D9%84%D9%81%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/mina-muzdalifah.html"
+  },
+  {
+   "id": "arafat",
+   "name": "مشعر عرفات وجبل الرحمة",
+   "area": "نحو 22 كم شرق مكة على طريق الطائف",
+   "about": "المشعر الوحيد الذي يقع خارج حدود الحرم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B4%D8%B9%D8%B1%20%D8%B9%D8%B1%D9%81%D8%A7%D8%AA%20%D9%88%D8%AC%D8%A8%D9%84%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/arafat.html",
+   "note": "24 ساعة خارج موسم الحج (اكتشف مكة)"
+  },
+  {
+   "id": "nimrah",
+   "name": "مسجد نمرة",
+   "area": "غرب عرفات",
+   "about": "جزء منه في عرفات وجزء خارجها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D9%86%D9%85%D8%B1%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/arafat.html"
+  },
+  {
+   "id": "bayah",
+   "name": "مسجد البيعة",
+   "area": "منى، قرب جمرة العقبة",
+   "about": "مسجد عباسي ظل مختفيا خلف جبل حتى 2007م",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B9%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/mina-muzdalifah.html"
+  },
+  {
+   "id": "tanim",
+   "name": "مسجد التنعيم (مسجد عائشة)",
+   "area": "طريق المدينة، 7.5 كم شمال المسجد الحرام",
+   "about": "حد الحرم من جهة المدينة، وله ثلاثة أسماء",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%AA%D9%86%D8%B9%D9%8A%D9%85%20%28%D9%85%D8%B3%D8%AC%D8%AF%20%D8%B9%D8%A7%D8%A6%D8%B4%D8%A9%29%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/taneem-jiranah-hudaybiyah.html",
+   "note": "طوال السنة"
+  },
+  {
+   "id": "jirana",
+   "name": "مسجد الجعرانة",
+   "area": "نحو 25 كم شمال شرق مكة",
+   "about": "بقي فيه النبي ﷺ ثلاث عشرة ليلة بعد حنين",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%AC%D8%B9%D8%B1%D8%A7%D9%86%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/taneem-jiranah-hudaybiyah.html"
+  },
+  {
+   "id": "hudaybiyah",
+   "name": "الحديبية (الشميسي)",
+   "area": "طريق جدة القديم، نحو 22 كم غرب المسجد الحرام",
+   "about": "هنا كُتب الصلح وفيه نزلت سورة الفتح، والبئر ما زالت موجودة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%A8%D9%8A%D8%A9%20%28%D8%A7%D9%84%D8%B4%D9%85%D9%8A%D8%B3%D9%8A%29%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/taneem-jiranah-hudaybiyah.html"
+  },
+  {
+   "id": "jinn",
+   "name": "مسجد الجن",
+   "area": "حي الغزة، بجوار مقبرة المعلاة",
+   "about": "لقوا محرابه مدفونا على عمق ثلاثة أمتار",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%AC%D9%86%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/jinn-mosque-almualla.html"
+  },
+  {
+   "id": "maala",
+   "name": "مقبرة المعلاة",
+   "area": "الحجون، نحو 1 كم شمال المسجد الحرام",
+   "about": "مقبرة أهل مكة من قبل الإسلام وما زالت تستقبل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D8%A8%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D8%A7%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/jinn-mosque-almualla.html"
+  },
+  {
+   "id": "haramain-museum",
+   "name": "معرض عمارة الحرمين الشريفين",
+   "area": "أم الجود، نحو 10 كم من الحرم",
+   "about": "باب الكعبة القديم وعمود من بناء ابن الزبير على بعد خطوة منك",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B9%D8%B1%D8%B6%20%D8%B9%D9%85%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81%D9%8A%D9%86%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/kiswa-factory.html",
+   "note": "الأحد إلى الخميس 8 ص إلى 8 م (اكتشف مكة)، وتتمدد في المواسم"
+  },
+  {
+   "id": "clock-museum",
+   "name": "متحف برج الساعة",
+   "area": "أبراج البيت، وقف الملك عبدالعزيز",
+   "about": "تبدأ من المجرات وتنتهي بشرفة على الكعبة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/clock-tower-museum.html",
+   "note": "السبت إلى الخميس 2 م إلى 11 م، الجمعة 4 م إلى 11 م (اكتشف مكة)",
+   "geo": [
+    21.4183,
+    39.8254
+   ]
+  },
+  {
+   "id": "kiswa",
+   "name": "مجمع الملك عبدالعزيز لكسوة الكعبة",
+   "area": "حي أم الجود",
+   "about": "ثوب الكعبة يُصنع من جديد كل سنة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D9%84%D9%83%D8%B3%D9%88%D8%A9%20%D8%A7%D9%84%D9%83%D8%B9%D8%A8%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/kiswa-factory.html"
+  },
+  {
+   "id": "zubaida",
+   "name": "عين زبيدة",
+   "area": "من وادي نعمان إلى مكة مرورا بعرفات ومزدلفة ومنى",
+   "about": "سقت مكة أكثر من 1200 سنة وما زال مجراها باقيا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D9%86%20%D8%B2%D8%A8%D9%8A%D8%AF%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/ain-zubaida.html"
+  },
+  {
+   "id": "khandama",
+   "name": "مطل جبل خندمة",
+   "area": "شرق المسجد الحرام",
+   "about": "من فوق تفهم مكة: وادٍ والحرم في قاعه",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D9%84%20%D8%AC%D8%A8%D9%84%20%D8%AE%D9%86%D8%AF%D9%85%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/night.html",
+   "geo": [
+    21.4019,
+    39.8397
+   ]
+  },
+  {
+   "id": "dinar-museum",
+   "name": "متحف الدينار الإسلامي",
+   "area": "حي الهجرة، مقابل جبل ثور",
+   "about": "أكثر من 4 آلاف عملة تحكي تاريخ الدول من جيوبها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/jabal-thawr.html",
+   "note": "9 ص إلى 9 م (اكتشف مكة)"
+  },
+  {
+   "id": "shishni",
+   "name": "ششني",
+   "area": "العوالي سنتر",
+   "about": "أكل البلد على يد شيف سعودي، في ديكور يوناني وعلى جدرانه أمثال حجازية. فيه مخبز يخبز كل يوم، وقائمة فطور.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B4%D8%B4%D9%86%D9%8A%20%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%84%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "mastour",
+   "name": "مستور الخديدي",
+   "area": "الشوقية",
+   "about": "تطبخ فيه سيدات من أهل مكة، والجلسة على الطراز القديم. اطلب السليق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%B3%D8%AA%D9%88%D8%B1%20%D8%A7%D9%84%D8%AE%D8%AF%D9%8A%D8%AF%D9%8A%20%D8%A7%D9%84%D8%B4%D9%88%D9%82%D9%8A%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "qadri",
+   "name": "مطعم القادري",
+   "area": "نحو 12 كم من الحرم",
+   "about": "بدأ سنة 2009م بالمعصوب وزاد عليه الفول والعريكة والتميس. مفتوح 24 ساعة، فينفعك بعد الفجر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B1%D9%8A%20%D9%85%D8%B9%D8%B5%D9%88%D8%A8%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "osaid",
+   "name": "مطعم أبو أسيد",
+   "area": "شارع فاطمة الزهراء",
+   "about": "عريكة وحنيني ومندي وكبسة بتقديم مرتب وجلسة تناسب العائلة. يفتح من 5 الفجر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D8%A8%D9%88%20%D8%A3%D8%B3%D9%8A%D8%AF%20%D9%85%D9%83%D8%A9%20%D9%81%D8%A7%D8%B7%D9%85%D8%A9%20%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D8%A1",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "abuzaid",
+   "name": "أبو زيد",
+   "area": "الشوقية وفروع أخرى",
+   "about": "يقدم الأكل الشعبي من أكثر من 60 سنة، وله عدة فروع في مكة. اختر الأقرب لك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D8%A8%D9%88%20%D8%B2%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B4%D9%88%D9%82%D9%8A%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "awal",
+   "name": "أول وتالي",
+   "area": "الشوقية، شارع عبدالله بن عباس",
+   "about": "طبخات شعبية من مناطق المملكة كلها، منها السليق والجريش.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D9%88%D9%84%20%D9%88%D8%AA%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D9%88%D9%82%D9%8A%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "coffee-museum",
+   "name": "متحف القهوة السعودية",
+   "area": "حي حراء الثقافي",
+   "about": "تشوف أدوات القهوة وطرقها في مناطق المملكة وتشربها في المكان نفسه. مناسب بعد متحف القرآن.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%20%D8%AD%D9%8A%20%D8%AD%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hira-cafes",
+   "name": "مطاعم ومقاهي حي حراء",
+   "area": "سفح جبل النور",
+   "about": "أطباق مكية وسعودية وجلسات في الهواء مقابل الجبل، ومحلات هدايا تراثية. أحلى وقتها بعد المغرب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%AD%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "kraweeta",
+   "name": "كرويتة",
+   "area": "السرايا مول، الستين",
+   "about": "الكرويته مقعد طويل كان في بيوت الحجاز، ومنه الاسم. ديكور حجازي وفطور وغداء، وفي المول ألعاب للأطفال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%83%D8%B1%D9%88%D9%8A%D8%AA%D8%A9%20%D8%A7%D9%84%D8%B3%D8%B1%D8%A7%D9%8A%D8%A7%20%D9%85%D9%88%D9%84%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "otaibi",
+   "name": "سوق العتيبية",
+   "area": "العتيبية، نحو 2.8 كم من الحرم",
+   "about": "من أقدم أسواق مكة الشعبية. بخور وعطور وقماش وذهب وتمر ومكسرات وحلويات قديمة، وأسعاره معقولة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D8%A8%D9%8A%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "am-qasim",
+   "name": "عم قاسم",
+   "area": "الستين والشرائع والعوالي",
+   "about": "بدأ سنة 1987م واسمه مربوط بالعريكة، تجيك سادة أو بإضافات مثل المكسرات والحليب المكثف. جرّبها فطور، ومعها فول ولحم مقلقل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B9%D8%B1%D9%8A%D9%83%D8%A9%20%D8%B9%D9%85%20%D9%82%D8%A7%D8%B3%D9%85%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "qarmoshi",
+   "name": "القرموشي",
+   "area": "النسيم وفروع أخرى",
+   "about": "فطور حجازي على أصوله: فول وبليلة ومعصوب ومطبق. الحصص تشبع، فاطلب طبقين وتقاسموها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%82%D8%B1%D9%85%D9%88%D8%B4%D9%8A%20%D9%81%D9%88%D9%84%20%D9%85%D8%B9%D8%B5%D9%88%D8%A8%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "meshraq",
+   "name": "مشراق",
+   "area": "العوالي",
+   "about": "يعرفه أهل مكة بالفطور: فول ومعصوب وفلافل مقرمشة. ثلاثة أدوار وفيه جلسات عائلية بقواطع، فيناسبك لو معك عيال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%B4%D8%B1%D8%A7%D9%82%20%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%84%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "khudari-sobia",
+   "name": "سوبيا سعيد خضري",
+   "area": "الرصيفة والمنصور والعوالي",
+   "about": "فتح العم سعيد خضري أول محل له سنة 1375هـ في الشبيكة قرب الحرم، ثم تنقّل مع التوسعات حتى الرصيفة. البيضاء من الشعير والحمراء من الزبيب، ويفتح من بعد الظهر حتى تخلص الكمية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D8%A8%D9%8A%D8%A7%20%D8%B3%D8%B9%D9%8A%D8%AF%20%D8%AE%D8%B6%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B1%D8%B5%D9%8A%D9%81%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "abu-nar",
+   "name": "حلويات أبو نار",
+   "area": "النزهة والشوقية",
+   "about": "عائلة مكية تقول إن صنعتها في الحلوى عمرها نحو 200 سنة. خذ اللدو واللبنية والطحينية بالهيل، وتصلح هدية من مكة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA%20%D8%A3%D8%A8%D9%88%20%D9%86%D8%A7%D8%B1%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "sindi-mutabbaq",
+   "name": "مطبق السندي",
+   "area": "الشوقية",
+   "about": "اسم معروف بالمطبق، ومعه أكلات شعبية سعودية. كُل المطبق أول ما ينزل من الصاج وهو حار، وفيه توصيل لو كنت في الفندق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A8%D9%82%20%D8%A7%D9%84%D8%B3%D9%86%D8%AF%D9%8A%20%D8%A7%D9%84%D8%B4%D9%88%D9%82%D9%8A%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "rawas-foul",
+   "name": "فول الرواس",
+   "area": "المعابدة",
+   "about": "فوّال عمره فوق 40 سنة، كان في الجميزة ثم انتقل إلى المعابدة. اطلب الفول مع التميس، وبعده عريكة أو معصوب للحلا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D9%84%20%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D8%B3%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "khlofah-foul",
+   "name": "فول علي خلوفة",
+   "area": "الخضراء",
+   "about": "عنده نحو 45 سنة في الفول والقلابة والعدس. مكانه في الخضراء بعيد عن زحمة الحرم، فناسب لو كنت بسيارتك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D9%84%20%D8%B9%D9%84%D9%8A%20%D8%AE%D9%84%D9%88%D9%81%D8%A9%20%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "anwar",
+   "name": "مطعم الأنوار",
+   "area": "شارع النور، الخنساء",
+   "about": "من مطاعم مكة القديمة، ويطبخ السليق والرز المديني والكابلي. فيه جلسة داخلية وأخرى في الهواء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A3%D9%86%D9%88%D8%A7%D8%B1%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D8%AE%D9%86%D8%B3%D8%A7%D8%A1%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "khaled-bukhari",
+   "name": "خالد للرز البخاري",
+   "area": "العتيبية، شارع الجزائر",
+   "about": "من أقدم محلات البخاري الشعبية في مكة، ورزه أحمر وأبيض وأصفر مع دجاج أو لحم. يفتح من 11 الصبح وما فيه قسم عائلات، فخذه سفري لو كنتم عائلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AE%D8%A7%D9%84%D8%AF%20%D9%84%D9%84%D8%B1%D8%B2%20%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D8%A8%D9%8A%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "boyoum",
+   "name": "البويوم",
+   "area": "شارع أم الكتاد",
+   "about": "مطعم جاوي عمره أكثر من 50 سنة، انتقل أكثر من مرة مع مشاريع الحرم. اطلب الساتي مع الرز وصوصه الخاص، ولا تنتظر ديكور جديد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A8%D9%88%D9%8A%D9%88%D9%85%20%D9%84%D9%84%D8%A3%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "kakiyah",
+   "name": "سوق الكعكية",
+   "area": "الكعكية، شارع إبراهيم الخليل",
+   "about": "سوق جملة من ثلاثة أدوار فيه مطاعم ومقاهي، وفي ركن الأكل بسطة إندونيسية للسوتو والباكسو. خذ منه معمول التمر للقهوة، ويزحم في رمضان وقبل العيد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D9%83%D8%B9%D9%83%D9%8A%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "majanna",
+   "name": "مجنّة",
+   "area": "ممشى حي النسيم",
+   "about": "سوق شتوي يستعيد الأسواق الشعبية القديمة، وفيه 20 مطعم ومقهيان وبسطات للأسر المنتجة. الدخول مجاني من 4 العصر إلى 2 الليل، ويستمر إلى مطلع مارس 2027.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%8A%D9%81%D9%86%D8%AA%20%D9%85%D8%AC%D9%86%D8%A9%20%D9%85%D9%85%D8%B4%D9%89%20%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D9%85%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "shurfa",
+   "name": "مطعم الشرفة",
+   "area": "أبراج البيت، المروة ريحان",
+   "about": "بوفيه عربي وعالمي يطل مباشرة على الكعبة. فيه جلسات عائلية ويفتح من 6 الصبح أغلب الأيام.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%B4%D8%B1%D9%81%D8%A9%20%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D8%A8%D9%8A%D8%AA%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "rehab",
+   "name": "مطعم الرحاب",
+   "area": "فندق دار التوحيد إنتركونتيننتال",
+   "about": "بوفيه عالمي والحرم قدامك. الغداء من 1 إلى 3:30، والعشاء من 7 إلى 11 مساءً.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%B1%D8%AD%D8%A7%D8%A8%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AA%D9%88%D8%AD%D9%8A%D8%AF%20%D8%A5%D9%86%D8%AA%D8%B1%D9%83%D9%88%D9%86%D8%AA%D9%8A%D9%86%D9%86%D8%AA%D8%A7%D9%84%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "moment",
+   "name": "لحظة كيف (كافيه مومنت)",
+   "area": "أبراج البيت، برج الساعة",
+   "about": "قهوة مختصة وحلا على خطوات من الحرم، ومن المكان إطلالة عليه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20Moment%20Makkah",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ratio",
+   "name": "ريشيو",
+   "area": "جبل عمر، فندق كونراد",
+   "about": "قهوة مختصة بأكثر من طريقة تحضير وجلسة خارجية تطل على الحرم. مفتوح 24 ساعة ويحلى في الشتاء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ratio%20Speciality%20Coffee%20Conrad%20Makkah%20Jabal%20Omar",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "hira-cafe",
+   "name": "مقهى حراء",
+   "area": "حي حراء الثقافي",
+   "about": "واجهات زجاج وجلسة خارجية قدامها الجبال، ومعجنات تنخبز كل يوم. مرّه الصبح مع زيارة الحي، ويوم الجمعة يفتح العصر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%AD%D8%B1%D8%A7%D8%A1%20%D8%AD%D9%8A%20%D8%AD%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "prime",
+   "name": "برايم",
+   "area": "جبل عمر، فندق كونراد",
+   "about": "مطعم ستيك مطبخه مفتوح، تشوف الطباخ يشوي وساحات الحرم قدامك. مفتوح كل يوم من 7 الصبح إلى 12 الليل، واحجز لو تبي طاولة عند الزجاج.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Prime%20Restaurant%20Conrad%20Jabal%20Omar%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "mado",
+   "name": "مادو",
+   "area": "أبراج البيت، برج الساعة",
+   "about": "تركي على خطوات من الحرم، وأحلى طاولاته عند الشباك المطل على الحرم. يزحم بعد المغرب والعشاء، فجِه الضحى واطلب المشويات والآيسكريم التركي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%A7%D8%AF%D9%88%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "address-restaurant",
+   "name": "مطعم فندق العنوان",
+   "area": "جبل عمر، فندق العنوان",
+   "about": "بوفيه فيه أطباق سعودية وحجازية وطبخ حي، وبعض طاولاته تطل على جهة الكعبة. الغداء من 1 إلى 3:30، والعشاء من 6:30 إلى 10:30 مساءً.",
+   "map": "https://www.google.com/maps/search/?api=1&query=The%20Restaurant%20Address%20Jabal%20Omar%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "waha",
+   "name": "مطعم الواحة",
+   "area": "جبل عمر، فندق حياة ريجنسي",
+   "about": "بوفيه مفتوح يطل على ساحات الحرم، والطباخين يجهزون الأكل قدامك. عنده قائمة خاصة للأطفال، فيريحك مع العيال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%A9%20%D8%AD%D9%8A%D8%A7%D8%A9%20%D8%B1%D9%8A%D8%AC%D9%86%D8%B3%D9%8A%20%D8%AC%D8%A8%D9%84%20%D8%B9%D9%85%D8%B1%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "majlis",
+   "name": "المجلس",
+   "area": "برج الساعة، فندق رافلز",
+   "about": "مطعم هادي بجلسة خارجية تشوف منها الحرم. اطلب اللازانيا أو الإسباغيتي بالأستاكوزا، واختم بالشوكولاتة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3%20%D8%B1%D8%A7%D9%81%D9%84%D8%B2%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "albait",
+   "name": "مطعم البيت",
+   "area": "أبراج البيت، المروة ريحان",
+   "about": "بوفيه يقدم الفطور والغداء والعشاء في الدور 11، وله شرفة تطل على الحرم. فيه كبسة سعودية ومقبلات وسلطات تكفي الكل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Al%20Bayt%20Restaurant%20Al%20Marwa%20Rayhaan%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ruwad",
+   "name": "مطعم الرواد",
+   "area": "أبراج البيت، سويس أوتيل",
+   "about": "بوفيه شرقي وعالمي بإطلالة على الحرم، وفطوره معروف بين نزلاء الأبراج. احجز طاولة عند الشباك، ومنه للحرم خطوات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Al%20Ruwad%20Restaurant%20Swissotel%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "shubaikah",
+   "name": "مقهى الشبيكة",
+   "area": "جرول، فندق أنجم",
+   "about": "مقهى فندق لكن فيه مطبق حجازي وعصير تمر بالحليب. قريب من ساحات الحرم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Al%20Shubaiikah%20Cafe%20Anjum%20Hotel%20Makkah",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dira",
+   "name": "مطعم الديرة",
+   "area": "برج الساعة، فندق فيرمونت",
+   "about": "بوفيه سعودي ومعه أطباق شامية، وأوزي يُقدم قدامك. مطعم فندق، فاحجز قبل ما تجي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Al%20Dira%20Restaurant%20Fairmont%20Makkah%20Clock%20Royal%20Tower",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "medd",
+   "name": "مد",
+   "area": "العوالي، دان بلازا",
+   "about": "محمصة ومقهى فتح سنة 2015، وتقول نسك إنه أول مقهى مختص في المنطقة الغربية. فيه ركن كتب عن تاريخ مكة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Medd%20Cafe%20Roastery%20Makkah%20%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%84%D9%8A",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "asemah-icecream",
+   "name": "آيسكريم العاصمة",
+   "area": "عند ساحات الحرم",
+   "about": "آيسكريم رخيص تعلّق فيه أهل مكة وزوارها من سنين، ومكانه عند ساحات الحرم. اطلبه مشكّل بأكثر من نكهة وكُله وأنت راجع للفندق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%8A%D8%B3%D9%83%D8%B1%D9%8A%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B1%D9%85%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tazaj",
+   "name": "الطازج",
+   "area": "العزيزية وجبل عمر",
+   "about": "سلسلة دجاج مشوي معروفة في المملكة، وأول فرع لها فتح في مكة سنة 1989م. خيار سهل وسعره معقول لو العيال ما يبون أكل شعبي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B7%D8%A7%D8%B2%D8%AC%20%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%D9%8A%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "rinaz",
+   "name": "ريناز كافيه",
+   "area": "العوالي، دكاكين بكة",
+   "about": "بدأ كوكيز تخبزه أخوات من عائلة القرشي في مطبخ البيت، ثم صار مصنع حلا ومقهى. فوق ركن للكتب وألعاب مثل الجاكارو والضومنة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D9%8A%D9%86%D8%A7%D8%B2%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%AF%D9%83%D8%A7%D9%83%D9%8A%D9%86%20%D8%A8%D9%83%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "qutah",
+   "name": "محمصة قوته",
+   "area": "الفرع الأقرب لك من الخريطة",
+   "about": "محمصة مكية تأسست سنة 2020م، وتقول عن نفسها إنها أول محمصة مختصة في مكة. تحمص بن إثيوبيا وكولومبيا والبرازيل والسلفادور، وتبيعه حبوب تاخذها معك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%85%D8%B5%D8%A9%20%D9%82%D9%88%D8%AA%D9%87%20%D9%84%D9%84%D9%82%D9%87%D9%88%D8%A9%20%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%B5%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "assam",
+   "name": "أسام للشاي والمخبوزات",
+   "area": "العوالي، دكاكين بكة",
+   "about": "لأهل الشاي قبل القهوة: كرك وشاي مختص من الهند والصين واليابان. معه خبز نابولي بالحلوم أو المسخن، ويفتح من 6 الصبح ما عدا الجمعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%B3%D8%A7%D9%85%20%D8%B4%D8%A7%D9%8A%20%D9%88%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%84%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "denden",
+   "name": "دندن",
+   "area": "الشوقية",
+   "about": "الأكل الجاوي جزء من سفرة مكة، وهنا تلقاه مرتب. اطلب الصحن المشكّل بلحم الدندن المقرمش، أو الساتي مع صوص الفول السوداني.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AF%D9%86%D8%AF%D9%86%20%D8%A7%D9%84%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%20%D8%A7%D9%84%D8%B4%D9%88%D9%82%D9%8A%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "kinara",
+   "name": "كينارا",
+   "area": "الخالدية",
+   "about": "هندي بجلسات خشب وإضاءة هادية ونباتات تغطي السقف. اطلب الروغان جوش أو البرياني وابدأ بسمبوسة الكيما، وأنسب وقت له العشاء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%83%D9%8A%D9%86%D8%A7%D8%B1%D8%A7%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A%20%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D8%AF%D9%8A%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "khayal",
+   "name": "خيال",
+   "area": "الزايدي",
+   "about": "مشاوي وأكل شامي وتركي على صوت شلالات داخل المطعم. الصبح معجنات مع الشاي، والعشاء إسكندر كباب، وفيه جلسات عائلية بقواطع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AE%D9%8A%D8%A7%D9%84%20%D8%A7%D9%84%D8%B2%D8%A7%D9%8A%D8%AF%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "leila",
+   "name": "ليلى",
+   "area": "العوالي، ساحة دان",
+   "about": "لبناني من دورين واجهته كلها زجاج، والنهار فيه أحلى. جرّب كباب الكرز والكبة باللبن، وانتبه أن الجلسات مفتوحة بدون قواطع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D9%84%D9%89%20%D8%B3%D8%A7%D8%AD%D8%A9%20%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%84%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "benedict",
+   "name": "بنديكت",
+   "area": "العوالي",
+   "about": "مقهى فطور يقصده أهل مكة، وطبقه بيض بنديكت على بريوش محمص. اجلس فوق في الصباح، الضوء يدخل من الزجاج والمكان هادي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%86%D8%AF%D9%8A%D9%83%D8%AA%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%84%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "joint",
+   "name": "جوينت",
+   "area": "الشوقية",
+   "about": "مقهى مختص من دورين، والأكثر طلب عنده اللاتيه مع كيكة البريتزل. قائمته تتغير مع الموسم، حتى رمضان له طبق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D9%88%D9%8A%D9%86%D8%AA%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%B4%D9%88%D9%82%D9%8A%D8%A9%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "lastoria",
+   "name": "لاستوريا",
+   "area": "العوالي",
+   "about": "قهوة وفطور من 8 الصبح في مكان دورين بمرايا وستائر ثقيلة. اطلب حلا التمر أو هرم الشوكولاتة اللي ينفتح على آيسكريم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%84%D8%A7%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D8%A7%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%84%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "voi",
+   "name": "فوي لاونج",
+   "area": "العوالي، شارع إبراهيم الجفالي",
+   "about": "قائمته من أكثر من 20 بلد، فينفع لمجموعة كل واحد فيها يبي شي. دوران واسعان وجلسة خارجية، واحجز في نهاية الأسبوع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D9%8A%20%D9%84%D8%A7%D9%88%D9%86%D8%AC%20%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%84%D9%8A%20%D9%85%D9%83%D8%A9",
+   "page": "https://makkah.naifalduraywish.com/eat.html"
+  }
+ ]
+}
