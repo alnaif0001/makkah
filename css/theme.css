@@ -40,3 +40,7 @@
 .eat .im.ty,.fc .im.ty{background:var(--lat2) center/26px 26px var(--wood);text-shadow:0 0 10px var(--wood),0 0 10px var(--wood),0 0 4px var(--wood)}
 @media(prefers-reduced-motion:reduce){.sc[aria-expanded=true]::before,.sc[aria-expanded=true]::after{transition:none}}
 @media(max-width:859px){.hero h1{font-size:min(47vw,34svh);inset:auto 0 max(400px,50svh)}.hero .rg{height:58%}.hero .hs{padding-bottom:86px;align-content:end}.hero .say{margin-bottom:10px}}
+
+/* كلمة مكة كاملة داخل الشاشة على الجوال */
+.hero h1{font-size:min(35vw,44svh)}
+@media(max-width:859px){.hero h1{font-size:min(35vw,34svh)}}
