@@ -57,3 +57,4 @@
 - [قبل ما تجي](https://makkah.naifalduraywish.com/before.html): التصريح والزحام والنقل
 - [مكة بالأرقام](https://makkah.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
 - [عن الدليل](https://makkah.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
+- [سياسة الموقع](https://makkah.naifalduraywish.com/policy.html): موقع شخصي مستقل، والخصوصية، وطلب التصحيح أو الحذف
